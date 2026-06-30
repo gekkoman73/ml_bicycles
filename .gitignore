@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.matplotlib-cache/
+
+# Local data and generated artifacts
+data/raw/*.csv
+data/interim/*
+data/processed/*
+models/*
+reports/figures/*
+
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+!reports/figures/.gitkeep
